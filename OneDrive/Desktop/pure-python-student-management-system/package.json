@@ -1,0 +1,16 @@
+{
+  "name": "pure-python-student-management-system",
+  "version": "1.0.0",
+  "description": "A student management system built with pure Python, http.server, and MySQL.",
+  "main": "server.py",
+  "scripts": {
+    "start": "python server.py"
+  },
+  "keywords": [
+    "python",
+    "mysql",
+    "student-management"
+  ],
+  "author": "",
+  "license": "ISC"
+}

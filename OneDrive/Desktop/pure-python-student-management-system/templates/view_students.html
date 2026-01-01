@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Students</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="/static/js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+    </header>
+
+    <nav>
+        <a href="/dashboard">Home</a>
+        <a href="/add_student">Add Student</a>
+        <a href="/view_students">View Students</a>
+        <a href="/logout">Logout</a>
+    </nav>
+
+    <div class="container">
+        <h2>Student List</h2>
+        
+        <!-- Table to display students -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- 
+                    This section <!-- STUDENT_ROWS --> will be replaced 
+                    by Python server.py with actual data from database 
+                -->
+                <!-- STUDENT_ROWS -->
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Login</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <!-- Link to external JS -->
+    <script src="/static/js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align: center;">Admin Login</h2>
+        
+        <!-- Login Form -->
+        <!-- Method: POST to secure credentials -->
+        <!-- Action: /login route in server.py -->
+        <form action="/login" method="POST" onsubmit="return validateForm()">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter username (admin)" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter password (password123)" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</body>
+</html>
